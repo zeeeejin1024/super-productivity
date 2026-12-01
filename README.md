@@ -262,3 +262,8 @@ There are two sets of docs: the official one, maintained in this repository, and
   <li><strong>Code-Focused:</strong> Does not provide guides or conceptual explanations.</li>
   <li><strong>Cost:</strong> Potential future cost and higher resource usage than static docs.</li>
 </ol>
+
+
+### 工作台课堂练习
+
+这块练习区用来核对电脑上和仓库网页里的同一份说明。
