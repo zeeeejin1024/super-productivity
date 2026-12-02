@@ -267,3 +267,4 @@ There are two sets of docs: the official one, maintained in this repository, and
 ### 工作台课堂练习
 
 这块练习区用来核对电脑上和仓库网页里的同一份说明。
+练习清单用来整理本周待办。
