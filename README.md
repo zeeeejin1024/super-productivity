@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  :globe_with_meridians: <a href="https://super-productivity.com/download/">在线试用（Open Web App）</a> 或 :computer: <a href="https://super-productivity.com/download/">下载安装（Download）</a>
+  :globe_with_meridians: <a href="https://app.super-productivity.com/">在线试用（Open Web App）</a> 或 :computer: <a href="https://super-productivity.com/download/">下载安装（Download）</a>
 </p>
 
 <br/>
